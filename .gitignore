@@ -1,0 +1,16 @@
+# Environment variables and passwords
+.env
+.env.*
+!.env.example
+
+# WordPress local files
+wp-content/uploads/
+
+# Database backups
+*.sql
+*.sql.gz
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
